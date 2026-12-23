@@ -12,8 +12,10 @@ VERSION="$(node -p 'require("./package.json").version')"
 DIST="$ROOT/dist"
 WORK="$DIST/pkg-work"
 STAGE="$WORK/root"
-APP_SIGN="${HASHLING_SIGN:-Developer ID Application: ABDUL RAHMAN SHAHZAD (VP9VT747BA)}"
-PKG_SIGN="${HASHLING_PKG_SIGN:-Developer ID Installer: ABDUL RAHMAN SHAHZAD (VP9VT747BA)}"
+# Finds the full name of a signing certificate in the keychain, or gives back the kind asked for if there is none.
+find_cert() { c="$(security find-identity -v 2>/dev/null | sed -n "s/.*\"\($1: .*\)\".*/\1/p" | head -n 1)"; echo "${c:-$1}"; }
+APP_SIGN="${HASHLING_SIGN:-$(find_cert "Developer ID Application")}"
+PKG_SIGN="${HASHLING_PKG_SIGN:-$(find_cert "Developer ID Installer")}"
 PROFILE="${HASHLING_NOTARY_PROFILE:-hashling}"
 UNSIGNED="${HASHLING_PKG_UNSIGNED:-}"
 NODE_VERSION=24.22.1

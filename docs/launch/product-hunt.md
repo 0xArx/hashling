@@ -33,7 +33,7 @@ You don't need to know security. Hashling watches over your Mac 24/7, checks tex
 
 **Maker's first comment** (post it the moment the launch goes live):
 
-Hi Product Hunt! I'm Abdulrahman, founder of Hashling.
+Hi Product Hunt! I'm the founder of Hashling.
 
 Big companies have security teams watching over them. The rest of us have had nobody to ask. AI changes that: anyone can now look after their own security, even if they've never thought about it before.
 

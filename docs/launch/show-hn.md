@@ -13,7 +13,7 @@ Show HN: Hashling, your own AI security engineer watching your Mac 24/7
 
 ## First comment (post it right after submitting)
 
-Hi HN, I'm Abdulrahman. Hashling is a free, MIT-licensed security agent for macOS. The idea: most people can't read a firewall alert or tell whether a startup item is dangerous, and they've never had anyone to ask. AI changes that. Hashling gives a normal person their own cybersecurity engineer, watching their Mac 24/7 and answering in plain words.
+Hi HN, I'm the maker of Hashling. It is a free, MIT-licensed security agent for macOS. The idea: most people can't read a firewall alert or tell whether a startup item is dangerous, and they've never had anyone to ask. AI changes that. Hashling gives a normal person their own cybersecurity engineer, watching their Mac 24/7 and answering in plain words.
 
 What it does:
 

@@ -12,7 +12,9 @@ cd "$ROOT"
 VERSION="$(node -p 'require("./package.json").version')"
 TAG="v$VERSION"
 DIST="$ROOT/dist"
-SIGN="${HASHLING_SIGN:-Developer ID Application: ABDUL RAHMAN SHAHZAD (VP9VT747BA)}"
+# Finds the full name of a signing certificate in the keychain, or gives back the kind asked for if there is none.
+find_cert() { c="$(security find-identity -v 2>/dev/null | sed -n "s/.*\"\($1: .*\)\".*/\1/p" | head -n 1)"; echo "${c:-$1}"; }
+SIGN="${HASHLING_SIGN:-$(find_cert "Developer ID Application")}"
 PROFILE="${HASHLING_NOTARY_PROFILE:-hashling}"
 REPO="${HASHLING_REPO:-0xArx/hashling}"
 PUBLISH=""; [ "${1:-}" = "--publish" ] && PUBLISH=1
